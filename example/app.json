@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "ImageAudioVideoExample",
+    "slug": "image-audio-video-example",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.example.imageaudiovideo",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.example.imageaudiovideo",
+      "minSdkVersion": 26
+    },
+    "plugins": [
+      "rn-av-binder",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos for testing."
+        }
+      ]
+    ]
+  }
+}

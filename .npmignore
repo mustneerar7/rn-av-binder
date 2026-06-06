@@ -1,0 +1,9 @@
+example/
+.github/
+*.test.ts
+*.spec.ts
+__tests__/
+.eslintrc*
+.prettierrc*
+tsconfig.json
+tsconfig.build.json

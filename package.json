@@ -1,0 +1,40 @@
+{
+  "name": "rn-av-binder",
+  "version": "1.0.1",
+  "description": "On-device image + audio → MP4 composition for React Native. AVFoundation (iOS) and MediaCodec/MediaMuxer (Android). New Architecture compatible.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "author": "mustneerahmadr7@gmail.com",
+  "files": [
+    "build/",
+    "ios/",
+    "android/",
+    "expo-module.config.json",
+    "rn-av-binder.podspec",
+    "app.plugin.js"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "video",
+    "audio",
+    "mp4",
+    "avfoundation",
+    "mediacodec"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": ">=52.0.0",
+    "expo-modules-core": "*",
+    "react-native": ">=0.76.0"
+  },
+  "devDependencies": {
+    "expo-modules-core": "^2.0.0",
+    "typescript": "^5.3.0"
+  }
+}
